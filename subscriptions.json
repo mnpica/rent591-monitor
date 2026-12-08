@@ -27,26 +27,28 @@
     {
       "id": "sub-1787050187051",
       "type": "sale",
-      "name": "三重 4房以上",
-      "group": "三重",
+      "name": "龍門附近買房",
+      "group": "我",
       "enabled": true,
-      "region": "3",
+      "region": "1",
       "sections": [
-        "43"
+        "2"
       ],
       "kind": "9",
       "layout": [
+        "3",
         "4"
       ],
       "shape": [
         "2"
       ],
-      "price_min": 0,
-      "price_max": 2500,
-      "acreage_min": null,
+      "price_min": 2000,
+      "price_max": 3500,
+      "acreage_min": 20,
       "acreage_max": null,
       "sort": "posttime_desc",
-      "houseage_max": null
+      "houseage_max": null,
+      "include_open_plan": false
     }
   ],
   "settings": {
