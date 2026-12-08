@@ -5,6 +5,7 @@
 
 詳細規劃見 [`PLAN.md`](PLAN.md)、規格見 [`CLAUDE.md`](CLAUDE.md)。
 
+
 ## 架構
 
 ```
