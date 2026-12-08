@@ -1,276 +1,1757 @@
 {
-  "generated_at": "2026-12-08T00:30:24+00:00",
+  "generated_at": "2026-12-08T00:56:20+00:00",
   "kind": "rent",
   "subscriptions": [
     {
       "id": "sub-001",
-      "name": "新北 板橋・三重・蘆洲・新莊 4房",
+      "name": "台北",
       "group": "我",
-      "fetched": 81,
-      "unique_added": 81
-    },
-    {
-      "id": "sub-002",
-      "name": "台北 松山・信義・大安・南港 4房",
-      "group": "我",
-      "fetched": 12,
-      "unique_added": 12
-    },
-    {
-      "id": "sub-003",
-      "name": "台北 士林・中山・大同・中正・萬華 4房",
-      "group": "我",
-      "fetched": 25,
-      "unique_added": 25
-    },
-    {
-      "id": "sub-004",
-      "name": "台北 北投・南港・文山 4房",
-      "group": "我",
-      "fetched": 13,
-      "unique_added": 13
+      "fetched": 37,
+      "unique_added": 37
     }
   ],
   "report": {
     "new": [
       {
-        "listing_id": "22476776",
-        "title": "元亨新富✨大四房大露台✨有意專業洽談",
-        "url": "https://rent.591.com.tw/22476776",
-        "image": "https://img2.591.com.tw/house/2026/09/07/178878019773290101.jpg!510x400.jpg",
-        "district": "三重區",
-        "street": "集賢路",
-        "community": "元亨新富特區",
+        "listing_id": "22473943",
+        "title": "民權西路.大橋頭站|寵物友善|家具可撤|可入籍",
+        "url": "https://rent.591.com.tw/22473943",
+        "image": "https://img1.591.com.tw/house/2026/12/07/179662830136913504.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
         "kind_name": "整層住家",
-        "rooms": 4,
+        "rooms": 3,
         "halls": 2,
         "baths": null,
-        "size_ping": 49.5,
-        "floor": "2F",
-        "total_floor": "15F",
-        "price": 44000,
-        "extra_fee": 5455,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 47999,
+        "extra_fee": 2985,
         "fee_included": [],
-        "total_monthly": 49455,
+        "total_monthly": 50984,
         "tags": [
+          "近捷運",
           "新上架",
+          "拎包入住",
           "近商圈",
           "有電梯",
-          "隨時可遷入",
-          "可開伙",
-          "可養寵物"
+          "隨時可遷入"
         ],
-        "poster_type": "代理人",
-        "poster_name": "陳先生",
-        "updated_rel": "6小時內更新",
+        "poster_type": "仲介",
+        "poster_name": "江小姐",
+        "updated_rel": "43分鐘內更新",
         "posted_at": "2026-12-08",
         "first_seen": "2026-12-08",
         "last_seen": "2026-12-08",
         "status": "active",
         "down_price": 0,
         "subscription_id": "sub-001",
-        "region": "新北市",
+        "region": "台北市",
         "groups": [
           "我"
         ],
         "price_history": [
           {
             "date": "2026-12-08",
-            "price": 49455
+            "price": 50984
           }
         ],
         "missing_count": 0,
         "watched": false
       },
       {
-        "listing_id": "22475194",
-        "title": "🏆汐止採光樓中樓｜可租補設籍報稅｜生活機能便利",
-        "url": "https://rent.591.com.tw/22475194",
-        "image": "https://img1.591.com.tw/house/2026/12/07/179663479622168109.jpg!510x400.jpg",
-        "district": "汐止區",
-        "street": "樟樹二路",
+        "listing_id": "22437785",
+        "title": "MRT大橋頭｜採光三房兩衛｜近捷運｜代收垃圾",
+        "url": "https://rent.591.com.tw/22437785",
+        "image": "https://img1.591.com.tw/house/2026/12/01/179611195990999200.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
         "community": null,
         "kind_name": "整層住家",
-        "rooms": 5,
+        "rooms": 3,
         "halls": 2,
         "baths": null,
-        "size_ping": 51.0,
-        "floor": "12F",
-        "total_floor": "14F",
-        "price": 39500,
-        "extra_fee": 3500,
+        "size_ping": 36.8,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 2935,
         "fee_included": [],
-        "total_monthly": 43000,
+        "total_monthly": 47935,
         "tags": [
+          "近捷運",
           "新上架",
-          "租金補貼",
-          "可報稅",
+          "拎包入住",
           "有電梯",
           "隨時可遷入",
           "可開伙"
         ],
         "poster_type": "仲介",
-        "poster_name": "林小姐",
-        "updated_rel": "16小時內更新",
+        "poster_name": "黃先生",
+        "updated_rel": "13小時內更新",
         "posted_at": "2026-12-08",
         "first_seen": "2026-12-08",
         "last_seen": "2026-12-08",
         "status": "active",
         "down_price": 0,
         "subscription_id": "sub-001",
-        "region": "新北市",
+        "region": "台北市",
         "groups": [
           "我"
         ],
         "price_history": [
           {
             "date": "2026-12-08",
-            "price": 43000
+            "price": 47935
           }
         ],
         "missing_count": 0,
         "watched": false
       },
       {
-        "listing_id": "22474204",
-        "title": "汐止福德商圈｜電梯4房｜質感裝潢｜可租補",
-        "url": "https://rent.591.com.tw/22474204",
-        "image": "https://img1.591.com.tw/video/cover/2026-11-03/3305114.png!1000x.water2.png",
-        "district": "汐止區",
-        "street": "福德二路",
-        "community": "長虹大鎮A區",
+        "listing_id": "22472461",
+        "title": "民權西路大橋頭捷運站⚡高樓採光3房2衛前後陽台可寵全天管理",
+        "url": "https://rent.591.com.tw/22472461",
+        "image": "https://img1.591.com.tw/house/2026/12/04/179636773317135202.png!510x400.png",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
         "kind_name": "整層住家",
-        "rooms": 4,
+        "rooms": 3,
         "halls": 2,
         "baths": null,
-        "size_ping": 32.8,
-        "floor": "9F",
-        "total_floor": "15F",
-        "price": 46300,
-        "extra_fee": 2700,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 44999,
+        "extra_fee": 3000,
         "fee_included": [],
-        "total_monthly": 49000,
+        "total_monthly": 47999,
         "tags": [
-          "影片賞屋",
+          "近捷運",
           "新上架",
-          "可報稅",
           "拎包入住",
           "有電梯",
-          "隨時可遷入"
+          "隨時可遷入",
+          "可開伙"
         ],
         "poster_type": "仲介",
-        "poster_name": "陳先生",
-        "updated_rel": "17小時內更新",
+        "poster_name": "李先生",
+        "updated_rel": "14小時內更新",
         "posted_at": "2026-12-08",
         "first_seen": "2026-12-08",
         "last_seen": "2026-12-08",
         "status": "active",
         "down_price": 0,
         "subscription_id": "sub-001",
-        "region": "新北市",
+        "region": "台北市",
         "groups": [
           "我"
         ],
         "price_history": [
           {
             "date": "2026-12-08",
-            "price": 49000
+            "price": 47999
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22443080",
+        "title": "美樂、民權西路*大同高樓採光3房2衛*傢俱可撤*有陽台*可寵",
+        "url": "https://rent.591.com.tw/22443080",
+        "image": "https://img1.591.com.tw/house/2026/12/02/179618679592008206.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "蔡振中",
+        "updated_rel": "22小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22450920",
+        "title": "大橋頭及民權西捷運/延三夜市/大稻埕商圈/晴光商圈/超值三房",
+        "url": "https://rent.591.com.tw/22450920",
+        "image": "https://img1.591.com.tw/house/2026/12/03/179627958350128906.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 51000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "陳先生",
+        "updated_rel": "3小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 51000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22461641",
+        "title": "🌸民權西路站/大橋頭站🌸全新大樓🆕可住、可工作室✅另車",
+        "url": "https://rent.591.com.tw/22461641",
+        "image": "https://img2.591.com.tw/house/2026/08/05/178589909483537708.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 33.6,
+        "floor": "3F",
+        "total_floor": "15F",
+        "price": 55000,
+        "extra_fee": 4365,
+        "fee_included": [],
+        "total_monthly": 59365,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙",
+          "有車位"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "許小姐",
+        "updated_rel": "57分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 59365
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22460954",
+        "title": "捷運北門站/寵物友善/超大露台/獨洗/開伙廚房/變頻冷暖",
+        "url": "https://rent.591.com.tw/22460954",
+        "image": "https://img2.591.com.tw/house/2026/12/03/179631097099701709.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "西寧北路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 35.0,
+        "floor": "頂樓加蓋",
+        "total_floor": "7F",
+        "price": 32998,
+        "extra_fee": 0,
+        "fee_included": [
+          "第四臺"
+        ],
+        "total_monthly": 32998,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "翁先生",
+        "updated_rel": "4天前更新",
+        "posted_at": "2026-12-04",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 32998
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22460428",
+        "title": "🍊民權西路/大橋頭站🍊24H管理｜可寵｜3房2衛｜採光佳",
+        "url": "https://rent.591.com.tw/22460428",
+        "image": "https://img2.591.com.tw/house/2026/12/04/179638812369694505.jpg!fit.1000x.water2.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "影片賞屋",
+          "近捷運",
+          "新上架",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "橙橙",
+        "updated_rel": "23小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22458734",
+        "title": "捷運大橋頭3分【超值3房2衛】附傢俱★警衛管理★皆有窗",
+        "url": "https://rent.591.com.tw/22458734",
+        "image": "https://img2.591.com.tw/house/2026/12/04/179637307649719002.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 32.0,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 47799,
+        "extra_fee": 2985,
+        "fee_included": [],
+        "total_monthly": 50784,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "近商圈",
+          "有電梯",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "曾先生",
+        "updated_rel": "11分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 50784
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22458310",
+        "title": "北門🚉超大露台☀️獨立洗曬👕採光通風✨拎包入住💼",
+        "url": "https://rent.591.com.tw/22458310",
+        "image": "https://img1.591.com.tw/video/cover/2026-12-04/3344897.png!1000x.water2.png",
+        "district": "大同區",
+        "street": "西寧北路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 36.0,
+        "floor": "頂樓加蓋",
+        "total_floor": "7F",
+        "price": 33000,
+        "extra_fee": 0,
+        "fee_included": [],
+        "total_monthly": 33000,
+        "tags": [
+          "影片賞屋",
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "羅永濬",
+        "updated_rel": "21小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 33000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22458242",
+        "title": "【漢特瑧邸】新成屋三房",
+        "url": "https://rent.591.com.tw/22458242",
+        "image": "https://img1.591.com.tw/video/cover/2026-11-11/3316084.png!1000x.water2.png",
+        "district": "大同區",
+        "street": "重慶北路三段236巷45弄",
+        "community": "漢特瑧邸",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 33.2,
+        "floor": "7F",
+        "total_floor": "12F",
+        "price": 56000,
+        "extra_fee": 0,
+        "fee_included": [],
+        "total_monthly": 56000,
+        "tags": [
+          "影片賞屋",
+          "新上架",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "楊小姐",
+        "updated_rel": "4天前更新",
+        "posted_at": "2026-12-04",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 56000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22457866",
+        "title": "民權西路站、雙捷運、新屋首住、空屋好規劃",
+        "url": "https://rent.591.com.tw/22457866",
+        "image": "https://img2.591.com.tw/house/2026/08/24/178754935471639707.jpeg!510x400.jpeg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 33.6,
+        "floor": "3F",
+        "total_floor": "15F",
+        "price": 55000,
+        "extra_fee": 4365,
+        "fee_included": [],
+        "total_monthly": 59365,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙",
+          "有車位"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "鄭小姐",
+        "updated_rel": "4天前更新",
+        "posted_at": "2026-12-04",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 59365
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22304089",
+        "title": "近捷運北門【秒殺3房3衛】警衛管理★報稅入籍★平車洽",
+        "url": "https://rent.591.com.tw/22304089",
+        "image": "https://img2.591.com.tw/house/2026/11/09/179420448864784809.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "延平北路一段",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 34.0,
+        "floor": "4F",
+        "total_floor": "14F",
+        "price": 59999,
+        "extra_fee": 11000,
+        "fee_included": [],
+        "total_monthly": 70999,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "可報稅",
+          "拎包入住",
+          "近商圈",
+          "有電梯"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "林先生",
+        "updated_rel": "10分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 70999
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22456046",
+        "title": "民權西路大橋站捷運|高樓採光通風好正3房|大空間",
+        "url": "https://rent.591.com.tw/22456046",
+        "image": "https://img1.591.com.tw/house/2026/12/01/179611286032332002.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "汪子傑",
+        "updated_rel": "2天前更新",
+        "posted_at": "2026-12-06",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22453475",
+        "title": "北門🌸寵物友善⭐️獨洗曬⭐️免爬高⭐️採光通風",
+        "url": "https://rent.591.com.tw/22453475",
+        "image": "https://img2.591.com.tw/house/2026/12/03/179629983770791809.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "西寧北路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 26.0,
+        "floor": "頂樓加蓋",
+        "total_floor": "7F",
+        "price": 33000,
+        "extra_fee": 125,
+        "fee_included": [],
+        "total_monthly": 33125,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "胡皓哲",
+        "updated_rel": "12小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 33125
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22451890",
+        "title": "🍎雙捷🍎11樓🍎3房2衛🍎有管理🍎寵可🍎",
+        "url": "https://rent.591.com.tw/22451890",
+        "image": "https://img1.591.com.tw/house/2026/12/03/179628551879168001.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 51000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "林小姐",
+        "updated_rel": "57分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 51000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22451598",
+        "title": "捷運大橋頭3分【超值3房2衛】瓦斯爐★獨洗陽台★警衛管理",
+        "url": "https://rent.591.com.tw/22451598",
+        "image": "https://img1.591.com.tw/house/2026/12/04/179636707992880903.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 32.0,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 47999,
+        "extra_fee": 2985,
+        "fee_included": [],
+        "total_monthly": 50984,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "近商圈",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "劉先生",
+        "updated_rel": "11分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 50984
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22451486",
+        "title": "⭐民權西路站⭐電梯3房⭐有天然瓦斯⭐雙陽台雙衛浴⭐可養寵物",
+        "url": "https://rent.591.com.tw/22451486",
+        "image": "https://img2.591.com.tw/house/2026/12/03/179628355498727709.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 33.0,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 2985,
+        "fee_included": [],
+        "total_monthly": 50985,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "彭聖雅",
+        "updated_rel": "15小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 50985
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22451110",
+        "title": "💎電梯高樓3房💎近民權西路站｜有管理｜可寵",
+        "url": "https://rent.591.com.tw/22451110",
+        "image": "https://img2.591.com.tw/house/2026/12/03/179628113161096006.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 51000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "王先生",
+        "updated_rel": "15小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 51000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22447248",
+        "title": "大同世界｜約33坪舒適三房｜獨立廚房｜雙衛浴",
+        "url": "https://rent.591.com.tw/22447248",
+        "image": "https://img2.591.com.tw/house/2026/12/02/179622156741594802.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄5號",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 33.0,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 2985,
+        "fee_included": [],
+        "total_monthly": 50985,
+        "tags": [
+          "屋主直租",
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯"
+        ],
+        "poster_type": "屋主",
+        "poster_name": "陳逸柔",
+        "updated_rel": "2天前更新",
+        "posted_at": "2026-12-06",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 50985
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22443826",
+        "title": "鉑斯-北門站🚩迪化街商圈🚩超值3房🚩乖寵",
+        "url": "https://rent.591.com.tw/22443826",
+        "image": "https://img2.591.com.tw/house/2026/12/02/179619193729560903.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "西寧北路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 35.0,
+        "floor": "頂樓加蓋",
+        "total_floor": "7F",
+        "price": 33000,
+        "extra_fee": 500,
+        "fee_included": [],
+        "total_monthly": 33500,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "值班人員",
+        "updated_rel": "24小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 33500
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22443591",
+        "title": "大橋頭*民權西路站*高樓景觀3房*採光通風好*可寵",
+        "url": "https://rent.591.com.tw/22443591",
+        "image": "https://img2.591.com.tw/house/2026/11/29/179593834760455008.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "近捷運",
+          "新上架",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "張先生",
+        "updated_rel": "57分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22434735",
+        "title": "西寧北路上華廈",
+        "url": "https://rent.591.com.tw/22434735",
+        "image": "https://img1.591.com.tw/house/2026/12/01/179609343392259100.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "西寧北路80號",
+        "community": "永樂大廈",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 1,
+        "baths": null,
+        "size_ping": 35.0,
+        "floor": "8F",
+        "total_floor": "8F",
+        "price": 33000,
+        "extra_fee": 0,
+        "fee_included": [
+          "第四臺"
+        ],
+        "total_monthly": 33000,
+        "tags": [
+          "屋主直租",
+          "近捷運",
+          "拎包入住",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "屋主",
+        "poster_name": "翁先生",
+        "updated_rel": "昨日更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 33000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22427045",
+        "title": "大橋頭~民權西路站~採光通風高樓景觀3房/生活機能強/可寵",
+        "url": "https://rent.591.com.tw/22427045",
+        "image": "https://img2.591.com.tw/house/2026/11/30/179600343775048901.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "近捷運",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "張先生",
+        "updated_rel": "19小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22415669",
+        "title": "鉑斯💖近北門站🚇寧夏夜市✨京站廣場-生活機能佳✨大空間家",
+        "url": "https://rent.591.com.tw/22415669",
+        "image": "https://img2.591.com.tw/house/2026/08/05/178589563645260707.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "天水路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 55.9,
+        "floor": "6F",
+        "total_floor": "11F",
+        "price": 58000,
+        "extra_fee": 1800,
+        "fee_included": [
+          "網路",
+          "第四臺",
+          "清潔費"
+        ],
+        "total_monthly": 59800,
+        "tags": [
+          "近捷運",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "值班人員",
+        "updated_rel": "24小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 59800
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22377746",
+        "title": "§民權西路大橋頭雙捷運全新大樓第一手入住.天使房東",
+        "url": "https://rent.591.com.tw/22377746",
+        "image": "https://img2.591.com.tw/house/2026/11/19/179508319132035901.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 35.0,
+        "floor": "3F",
+        "total_floor": "15F",
+        "price": 55000,
+        "extra_fee": 7365,
+        "fee_included": [],
+        "total_monthly": 62365,
+        "tags": [
+          "近捷運",
+          "有電梯",
+          "可開伙",
+          "有車位"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "陳小姐",
+        "updated_rel": "57分鐘內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 62365
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22376059",
+        "title": "💘可寵物💘24H管理💘近民權西路站",
+        "url": "https://rent.591.com.tw/22376059",
+        "image": "https://img2.591.com.tw/house/2026/12/04/179637788974865808.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": "大同世界大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 48000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 51000,
+        "tags": [
+          "近捷運",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "王先生",
+        "updated_rel": "3天前更新",
+        "posted_at": "2026-12-05",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 51000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22368947",
+        "title": "品嘉Whouse3房民權西路雙捷運車位另計費用",
+        "url": "https://rent.591.com.tw/22368947",
+        "image": "https://img1.591.com.tw/video/cover/2026-10-18/3285993.png!1000x.water2.png",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": "品嘉W house",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 35.1,
+        "floor": "3F",
+        "total_floor": "15F",
+        "price": 55000,
+        "extra_fee": 4365,
+        "fee_included": [],
+        "total_monthly": 59365,
+        "tags": [
+          "影片賞屋",
+          "近捷運",
+          "租金補貼",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "楊佳穎",
+        "updated_rel": "20天前更新",
+        "posted_at": "2026-11-18",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 59365
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22342985",
+        "title": "◎正迪化街大稻埕商圈稀有電梯華廈交通生活機能完整方便",
+        "url": "https://rent.591.com.tw/22342985",
+        "image": "https://img2.591.com.tw/house/2026/11/05/179388000707247001.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "迪化街一段",
+        "community": "美華",
+        "kind_name": "整層住家",
+        "rooms": 4,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 46.0,
+        "floor": "4F",
+        "total_floor": "8F",
+        "price": 58000,
+        "extra_fee": 2000,
+        "fee_included": [],
+        "total_monthly": 60000,
+        "tags": [
+          "近捷運",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "蔡先生",
+        "updated_rel": "15小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 60000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22332570",
+        "title": "近台北車站/官方賴預約時間/詳情文宣說明",
+        "url": "https://rent.591.com.tw/22332570",
+        "image": "https://img1.591.com.tw/house/2026/11/11/179438883400855203.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "塔城街50巷12弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 25.0,
+        "floor": "4F",
+        "total_floor": "6F",
+        "price": 34000,
+        "extra_fee": 0,
+        "fee_included": [],
+        "total_monthly": 34000,
+        "tags": [
+          "近捷運",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "鄭先生",
+        "updated_rel": "21小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 34000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22330631",
+        "title": "鉑斯💖民權西路站、大橋頭站、新屋首住、3房🚗另車💖",
+        "url": "https://rent.591.com.tw/22330631",
+        "image": "https://img1.591.com.tw/house/2026/10/19/179237393005210805.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 33.6,
+        "floor": "3F",
+        "total_floor": "15F",
+        "price": 55000,
+        "extra_fee": 4365,
+        "fee_included": [],
+        "total_monthly": 59365,
+        "tags": [
+          "近捷運",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入",
+          "可開伙",
+          "有車位"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "值班人員",
+        "updated_rel": "24小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 59365
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22325457",
+        "title": "鉑斯💖民權西路✨大橋站🚇大空間",
+        "url": "https://rent.591.com.tw/22325457",
+        "image": "https://img1.591.com.tw/house/2026/11/10/179429699472632901.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路144巷5弄",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 36.7,
+        "floor": "11F",
+        "total_floor": "17F",
+        "price": 45000,
+        "extra_fee": 3000,
+        "fee_included": [],
+        "total_monthly": 48000,
+        "tags": [
+          "近捷運",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "可開伙",
+          "可養寵物"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "值班人員",
+        "updated_rel": "24小時內更新",
+        "posted_at": "2026-12-08",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 48000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "22318979",
+        "title": "延平北路近北車大稻埕電梯管理三房",
+        "url": "https://rent.591.com.tw/22318979",
+        "image": "https://img2.591.com.tw/video/cover/2024-07-28/1169310.png!1000x.water2.png",
+        "district": "大同區",
+        "street": "延平北路二段",
+        "community": "財群金融大樓",
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": null,
+        "size_ping": 45.4,
+        "floor": "7F",
+        "total_floor": "11F",
+        "price": 58000,
+        "extra_fee": 0,
+        "fee_included": [
+          "管理費"
+        ],
+        "total_monthly": 58000,
+        "tags": [
+          "影片賞屋",
+          "近捷運",
+          "拎包入住",
+          "近商圈",
+          "有電梯",
+          "隨時可遷入"
+        ],
+        "poster_type": "仲介",
+        "poster_name": "吳先生",
+        "updated_rel": "2天前更新",
+        "posted_at": "2026-12-06",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "down_price": 0,
+        "subscription_id": "sub-001",
+        "region": "台北市",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 58000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "C360953",
+        "source": "sinyi",
+        "title": "迪化街電梯四房有前後陽台",
+        "url": "https://www.sinyi.com.tw/rent/houseno/C360953",
+        "image": "https://res.sinyi.com.tw/rent/C360953/smallimg/A.JPG",
+        "region": "台北市",
+        "district": "大同區",
+        "street": "迪化街一段",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 4,
+        "halls": 2,
+        "baths": 1,
+        "size_ping": 46.05,
+        "floor": "4",
+        "total_floor": "8",
+        "price": 58000,
+        "extra_fee": 0,
+        "fee_included": [],
+        "total_monthly": 58000,
+        "tags": [],
+        "poster_type": "信義房屋",
+        "poster_name": null,
+        "updated_rel": "2026/10/26 19:47",
+        "posted_at": "2026-10-26",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "subscription_id": "sub-001",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 58000
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      },
+      {
+        "listing_id": "C367645",
+        "source": "sinyi",
+        "title": "民權西雙捷運全新電梯三房",
+        "url": "https://www.sinyi.com.tw/rent/houseno/C367645",
+        "image": "https://res.sinyi.com.tw/rent/C367645/smallimg/A.JPG",
+        "region": "台北市",
+        "district": "大同區",
+        "street": "民權西路",
+        "community": null,
+        "kind_name": "整層住家",
+        "rooms": 3,
+        "halls": 2,
+        "baths": 2,
+        "size_ping": 33.57,
+        "floor": "3",
+        "total_floor": "15",
+        "price": 55000,
+        "extra_fee": 0,
+        "fee_included": [],
+        "total_monthly": 55000,
+        "tags": [],
+        "poster_type": "信義房屋",
+        "poster_name": null,
+        "updated_rel": "2026/10/01 19:32",
+        "posted_at": "2026-10-01",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08",
+        "status": "active",
+        "subscription_id": "sub-001",
+        "groups": [
+          "我"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-08",
+            "price": 55000
           }
         ],
         "missing_count": 0,
         "watched": false
       }
     ],
-    "price_drop": [
+    "price_drop": [],
+    "removed": [
       {
-        "listing_id": "22454760",
-        "title": "南港生活4房高樓景觀豪宅-電梯大樓+車位",
-        "url": "https://rent.591.com.tw/22454760",
-        "image": "https://img2.591.com.tw/house/2026/12/04/179631667947935306.jpg!510x400.jpg",
-        "district": "汐止區",
-        "street": "東勢街190巷",
-        "community": "中研山莊一期",
+        "listing_id": "22462417",
+        "title": "💖全新裝潢💖民權西捷運4房有露臺✨中信佑佑",
+        "url": "https://rent.591.com.tw/22462417",
+        "image": "https://img2.591.com.tw/house/2026/12/05/179644751075370304.jpg!510x400.jpg",
+        "district": "大同區",
+        "street": "民權西路146號",
+        "community": "幸鴻大廈",
         "kind_name": "整層住家",
         "rooms": 4,
-        "halls": 3,
+        "halls": 2,
         "baths": null,
-        "size_ping": 40.0,
+        "size_ping": 30.8,
         "floor": "6F",
-        "total_floor": "7F",
-        "price": 36000,
-        "extra_fee": 1680,
+        "total_floor": "15F",
+        "price": 48000,
+        "extra_fee": 3230,
         "fee_included": [],
-        "total_monthly": 37680,
+        "total_monthly": 51230,
         "tags": [
+          "近捷運",
           "新上架",
           "租金補貼",
-          "拎包入住",
+          "可報稅",
           "有電梯",
           "可開伙"
         ],
-        "poster_type": "代理人",
-        "poster_name": "陳小姐",
-        "updated_rel": "15小時內更新",
-        "posted_at": "2026-12-08",
-        "first_seen": "2026-12-03",
-        "last_seen": "2026-12-08",
-        "status": "active",
-        "down_price": 0,
-        "subscription_id": "sub-001",
-        "region": "新北市",
-        "groups": [
-          "我"
-        ],
-        "price_history": [
-          {
-            "date": "2026-12-03",
-            "price": 40680
-          },
-          {
-            "date": "2026-12-08",
-            "price": 37680
-          }
-        ],
-        "missing_count": 0,
-        "old_price": 40680,
-        "new_price": 37680,
-        "drop": 3000,
-        "drop_pct": 7.4
-      },
-      {
-        "listing_id": "22362104",
-        "title": "兆基社會住宅🏠西門龍山雙捷生活圈｜貴陽街稀有四房雙衛｜可租",
-        "url": "https://rent.591.com.tw/22362104",
-        "image": "https://img1.591.com.tw/house/2026/11/20/179514928915059900.jpg!510x400.jpg",
-        "district": "萬華區",
-        "street": "貴陽街二段",
-        "community": null,
-        "kind_name": "整層住家",
-        "rooms": 4,
-        "halls": 1,
-        "baths": null,
-        "size_ping": 39.7,
-        "floor": "5F",
-        "total_floor": "10F",
-        "price": 38500,
-        "extra_fee": 1000,
-        "fee_included": [],
-        "total_monthly": 39500,
-        "tags": [
-          "近捷運",
-          "免服務費",
-          "社會住宅",
-          "可報稅",
-          "近商圈",
-          "有電梯"
-        ],
         "poster_type": "仲介",
-        "poster_name": "蔡先生",
-        "updated_rel": "16小時內更新",
-        "posted_at": "2026-12-08",
-        "first_seen": "2026-11-17",
-        "last_seen": "2026-12-08",
-        "status": "active",
+        "poster_name": "陳宜佑",
+        "updated_rel": "昨日更新",
+        "posted_at": "2026-12-07",
+        "first_seen": "2026-12-05",
+        "last_seen": "2026-12-07",
+        "status": "removed",
         "down_price": 0,
         "subscription_id": "sub-003",
         "region": "台北市",
@@ -279,24 +1760,1823 @@
         ],
         "price_history": [
           {
-            "date": "2026-11-17",
-            "price": 40000
-          },
-          {
-            "date": "2026-12-08",
-            "price": 39500
+            "date": "2026-12-05",
+            "price": 51230
           }
         ],
-        "missing_count": 0,
-        "old_price": 40000,
-        "new_price": 39500,
-        "drop": 500,
-        "drop_pct": 1.2
+        "missing_count": 2,
+        "watched": false
       }
-    ],
-    "removed": []
+    ]
   },
   "listings": {
+    "22473943": {
+      "listing_id": "22473943",
+      "title": "民權西路.大橋頭站|寵物友善|家具可撤|可入籍",
+      "url": "https://rent.591.com.tw/22473943",
+      "image": "https://img1.591.com.tw/house/2026/12/07/179662830136913504.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 47999,
+      "extra_fee": 2985,
+      "fee_included": [],
+      "total_monthly": 50984,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "江小姐",
+      "updated_rel": "43分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50984
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22437785": {
+      "listing_id": "22437785",
+      "title": "MRT大橋頭｜採光三房兩衛｜近捷運｜代收垃圾",
+      "url": "https://rent.591.com.tw/22437785",
+      "image": "https://img1.591.com.tw/house/2026/12/01/179611195990999200.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.8,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 2935,
+      "fee_included": [],
+      "total_monthly": 47935,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "黃先生",
+      "updated_rel": "13小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 47935
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22472461": {
+      "listing_id": "22472461",
+      "title": "民權西路大橋頭捷運站⚡高樓採光3房2衛前後陽台可寵全天管理",
+      "url": "https://rent.591.com.tw/22472461",
+      "image": "https://img1.591.com.tw/house/2026/12/04/179636773317135202.png!510x400.png",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 44999,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 47999,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "李先生",
+      "updated_rel": "14小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 47999
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22443080": {
+      "listing_id": "22443080",
+      "title": "美樂、民權西路*大同高樓採光3房2衛*傢俱可撤*有陽台*可寵",
+      "url": "https://rent.591.com.tw/22443080",
+      "image": "https://img1.591.com.tw/house/2026/12/02/179618679592008206.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "蔡振中",
+      "updated_rel": "22小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22450920": {
+      "listing_id": "22450920",
+      "title": "大橋頭及民權西捷運/延三夜市/大稻埕商圈/晴光商圈/超值三房",
+      "url": "https://rent.591.com.tw/22450920",
+      "image": "https://img1.591.com.tw/house/2026/12/03/179627958350128906.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 51000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "陳先生",
+      "updated_rel": "3小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 51000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22461641": {
+      "listing_id": "22461641",
+      "title": "🌸民權西路站/大橋頭站🌸全新大樓🆕可住、可工作室✅另車",
+      "url": "https://rent.591.com.tw/22461641",
+      "image": "https://img2.591.com.tw/house/2026/08/05/178589909483537708.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.6,
+      "floor": "3F",
+      "total_floor": "15F",
+      "price": 55000,
+      "extra_fee": 4365,
+      "fee_included": [],
+      "total_monthly": 59365,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙",
+        "有車位"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "許小姐",
+      "updated_rel": "57分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 59365
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22460954": {
+      "listing_id": "22460954",
+      "title": "捷運北門站/寵物友善/超大露台/獨洗/開伙廚房/變頻冷暖",
+      "url": "https://rent.591.com.tw/22460954",
+      "image": "https://img2.591.com.tw/house/2026/12/03/179631097099701709.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "西寧北路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 35.0,
+      "floor": "頂樓加蓋",
+      "total_floor": "7F",
+      "price": 32998,
+      "extra_fee": 0,
+      "fee_included": [
+        "第四臺"
+      ],
+      "total_monthly": 32998,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "翁先生",
+      "updated_rel": "4天前更新",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 32998
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22460428": {
+      "listing_id": "22460428",
+      "title": "🍊民權西路/大橋頭站🍊24H管理｜可寵｜3房2衛｜採光佳",
+      "url": "https://rent.591.com.tw/22460428",
+      "image": "https://img2.591.com.tw/house/2026/12/04/179638812369694505.jpg!fit.1000x.water2.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "影片賞屋",
+        "近捷運",
+        "新上架",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "橙橙",
+      "updated_rel": "23小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22458734": {
+      "listing_id": "22458734",
+      "title": "捷運大橋頭3分【超值3房2衛】附傢俱★警衛管理★皆有窗",
+      "url": "https://rent.591.com.tw/22458734",
+      "image": "https://img2.591.com.tw/house/2026/12/04/179637307649719002.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 32.0,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 47799,
+      "extra_fee": 2985,
+      "fee_included": [],
+      "total_monthly": 50784,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "近商圈",
+        "有電梯",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "曾先生",
+      "updated_rel": "11分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50784
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22458310": {
+      "listing_id": "22458310",
+      "title": "北門🚉超大露台☀️獨立洗曬👕採光通風✨拎包入住💼",
+      "url": "https://rent.591.com.tw/22458310",
+      "image": "https://img1.591.com.tw/video/cover/2026-12-04/3344897.png!1000x.water2.png",
+      "district": "大同區",
+      "street": "西寧北路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 36.0,
+      "floor": "頂樓加蓋",
+      "total_floor": "7F",
+      "price": 33000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 33000,
+      "tags": [
+        "影片賞屋",
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "羅永濬",
+      "updated_rel": "21小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 33000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22458242": {
+      "listing_id": "22458242",
+      "title": "【漢特瑧邸】新成屋三房",
+      "url": "https://rent.591.com.tw/22458242",
+      "image": "https://img1.591.com.tw/video/cover/2026-11-11/3316084.png!1000x.water2.png",
+      "district": "大同區",
+      "street": "重慶北路三段236巷45弄",
+      "community": "漢特瑧邸",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 33.2,
+      "floor": "7F",
+      "total_floor": "12F",
+      "price": 56000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 56000,
+      "tags": [
+        "影片賞屋",
+        "新上架",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "楊小姐",
+      "updated_rel": "4天前更新",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 56000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22457866": {
+      "listing_id": "22457866",
+      "title": "民權西路站、雙捷運、新屋首住、空屋好規劃",
+      "url": "https://rent.591.com.tw/22457866",
+      "image": "https://img2.591.com.tw/house/2026/08/24/178754935471639707.jpeg!510x400.jpeg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.6,
+      "floor": "3F",
+      "total_floor": "15F",
+      "price": 55000,
+      "extra_fee": 4365,
+      "fee_included": [],
+      "total_monthly": 59365,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙",
+        "有車位"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "鄭小姐",
+      "updated_rel": "4天前更新",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 59365
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22304089": {
+      "listing_id": "22304089",
+      "title": "近捷運北門【秒殺3房3衛】警衛管理★報稅入籍★平車洽",
+      "url": "https://rent.591.com.tw/22304089",
+      "image": "https://img2.591.com.tw/house/2026/11/09/179420448864784809.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "延平北路一段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 34.0,
+      "floor": "4F",
+      "total_floor": "14F",
+      "price": 59999,
+      "extra_fee": 11000,
+      "fee_included": [],
+      "total_monthly": 70999,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "可報稅",
+        "拎包入住",
+        "近商圈",
+        "有電梯"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "林先生",
+      "updated_rel": "10分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 70999
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22456046": {
+      "listing_id": "22456046",
+      "title": "民權西路大橋站捷運|高樓採光通風好正3房|大空間",
+      "url": "https://rent.591.com.tw/22456046",
+      "image": "https://img1.591.com.tw/house/2026/12/01/179611286032332002.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "汪子傑",
+      "updated_rel": "2天前更新",
+      "posted_at": "2026-12-06",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22453475": {
+      "listing_id": "22453475",
+      "title": "北門🌸寵物友善⭐️獨洗曬⭐️免爬高⭐️採光通風",
+      "url": "https://rent.591.com.tw/22453475",
+      "image": "https://img2.591.com.tw/house/2026/12/03/179629983770791809.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "西寧北路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 26.0,
+      "floor": "頂樓加蓋",
+      "total_floor": "7F",
+      "price": 33000,
+      "extra_fee": 125,
+      "fee_included": [],
+      "total_monthly": 33125,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "胡皓哲",
+      "updated_rel": "12小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 33125
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22451890": {
+      "listing_id": "22451890",
+      "title": "🍎雙捷🍎11樓🍎3房2衛🍎有管理🍎寵可🍎",
+      "url": "https://rent.591.com.tw/22451890",
+      "image": "https://img1.591.com.tw/house/2026/12/03/179628551879168001.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 51000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "林小姐",
+      "updated_rel": "57分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 51000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22451598": {
+      "listing_id": "22451598",
+      "title": "捷運大橋頭3分【超值3房2衛】瓦斯爐★獨洗陽台★警衛管理",
+      "url": "https://rent.591.com.tw/22451598",
+      "image": "https://img1.591.com.tw/house/2026/12/04/179636707992880903.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 32.0,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 47999,
+      "extra_fee": 2985,
+      "fee_included": [],
+      "total_monthly": 50984,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "近商圈",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "劉先生",
+      "updated_rel": "11分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50984
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22451486": {
+      "listing_id": "22451486",
+      "title": "⭐民權西路站⭐電梯3房⭐有天然瓦斯⭐雙陽台雙衛浴⭐可養寵物",
+      "url": "https://rent.591.com.tw/22451486",
+      "image": "https://img2.591.com.tw/house/2026/12/03/179628355498727709.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.0,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 2985,
+      "fee_included": [],
+      "total_monthly": 50985,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "彭聖雅",
+      "updated_rel": "15小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50985
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22451110": {
+      "listing_id": "22451110",
+      "title": "💎電梯高樓3房💎近民權西路站｜有管理｜可寵",
+      "url": "https://rent.591.com.tw/22451110",
+      "image": "https://img2.591.com.tw/house/2026/12/03/179628113161096006.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 51000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "王先生",
+      "updated_rel": "15小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 51000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22447248": {
+      "listing_id": "22447248",
+      "title": "大同世界｜約33坪舒適三房｜獨立廚房｜雙衛浴",
+      "url": "https://rent.591.com.tw/22447248",
+      "image": "https://img2.591.com.tw/house/2026/12/02/179622156741594802.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄5號",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.0,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 2985,
+      "fee_included": [],
+      "total_monthly": 50985,
+      "tags": [
+        "屋主直租",
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯"
+      ],
+      "poster_type": "屋主",
+      "poster_name": "陳逸柔",
+      "updated_rel": "2天前更新",
+      "posted_at": "2026-12-06",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50985
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22443826": {
+      "listing_id": "22443826",
+      "title": "鉑斯-北門站🚩迪化街商圈🚩超值3房🚩乖寵",
+      "url": "https://rent.591.com.tw/22443826",
+      "image": "https://img2.591.com.tw/house/2026/12/02/179619193729560903.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "西寧北路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 35.0,
+      "floor": "頂樓加蓋",
+      "total_floor": "7F",
+      "price": 33000,
+      "extra_fee": 500,
+      "fee_included": [],
+      "total_monthly": 33500,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "值班人員",
+      "updated_rel": "24小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 33500
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22443591": {
+      "listing_id": "22443591",
+      "title": "大橋頭*民權西路站*高樓景觀3房*採光通風好*可寵",
+      "url": "https://rent.591.com.tw/22443591",
+      "image": "https://img2.591.com.tw/house/2026/11/29/179593834760455008.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "近捷運",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "張先生",
+      "updated_rel": "57分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22434735": {
+      "listing_id": "22434735",
+      "title": "西寧北路上華廈",
+      "url": "https://rent.591.com.tw/22434735",
+      "image": "https://img1.591.com.tw/house/2026/12/01/179609343392259100.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "西寧北路80號",
+      "community": "永樂大廈",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 35.0,
+      "floor": "8F",
+      "total_floor": "8F",
+      "price": 33000,
+      "extra_fee": 0,
+      "fee_included": [
+        "第四臺"
+      ],
+      "total_monthly": 33000,
+      "tags": [
+        "屋主直租",
+        "近捷運",
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "屋主",
+      "poster_name": "翁先生",
+      "updated_rel": "昨日更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 33000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22427045": {
+      "listing_id": "22427045",
+      "title": "大橋頭~民權西路站~採光通風高樓景觀3房/生活機能強/可寵",
+      "url": "https://rent.591.com.tw/22427045",
+      "image": "https://img2.591.com.tw/house/2026/11/30/179600343775048901.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "張先生",
+      "updated_rel": "19小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22419830": {
+      "listing_id": "22419830",
+      "title": "屋主整層4房32坪近台北車站近三個捷運站仲介勿擾服務管理0元",
+      "url": "https://rent.591.com.tw/22419830",
+      "image": "https://images.591.com.tw/index/house/newVersion/noImgBigNew.png",
+      "district": "大同區",
+      "street": "承德路二段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 1,
+      "baths": null,
+      "size_ping": 30.0,
+      "floor": "2F",
+      "total_floor": "5F",
+      "price": 35000,
+      "extra_fee": 0,
+      "fee_included": [
+        "管理費",
+        "網路",
+        "第四臺"
+      ],
+      "total_monthly": 35000,
+      "tags": [
+        "屋主直租",
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "屋主",
+      "poster_name": "屋主帶看屋",
+      "updated_rel": "13小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-28",
+          "price": 34000
+        },
+        {
+          "date": "2026-12-04",
+          "price": 35000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22415669": {
+      "listing_id": "22415669",
+      "title": "鉑斯💖近北門站🚇寧夏夜市✨京站廣場-生活機能佳✨大空間家",
+      "url": "https://rent.591.com.tw/22415669",
+      "image": "https://img2.591.com.tw/house/2026/08/05/178589563645260707.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "天水路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 55.9,
+      "floor": "6F",
+      "total_floor": "11F",
+      "price": 58000,
+      "extra_fee": 1800,
+      "fee_included": [
+        "網路",
+        "第四臺",
+        "清潔費"
+      ],
+      "total_monthly": 59800,
+      "tags": [
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "值班人員",
+      "updated_rel": "24小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 59800
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22393091": {
+      "listing_id": "22393091",
+      "title": "可夥/雅緻居所/宜居首選",
+      "url": "https://rent.591.com.tw/22393091",
+      "image": "https://img2.591.com.tw/house/2026/11/23/179540723484183200.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民族西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.1,
+      "floor": "2F",
+      "total_floor": "7F",
+      "price": 42000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 42000,
+      "tags": [
+        "拎包入住",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "游潔霖",
+      "updated_rel": "15天前更新",
+      "posted_at": "2026-11-23",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-23",
+          "price": 42000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22377746": {
+      "listing_id": "22377746",
+      "title": "§民權西路大橋頭雙捷運全新大樓第一手入住.天使房東",
+      "url": "https://rent.591.com.tw/22377746",
+      "image": "https://img2.591.com.tw/house/2026/11/19/179508319132035901.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 35.0,
+      "floor": "3F",
+      "total_floor": "15F",
+      "price": 55000,
+      "extra_fee": 7365,
+      "fee_included": [],
+      "total_monthly": 62365,
+      "tags": [
+        "近捷運",
+        "有電梯",
+        "可開伙",
+        "有車位"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "陳小姐",
+      "updated_rel": "57分鐘內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 62365
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22376059": {
+      "listing_id": "22376059",
+      "title": "💘可寵物💘24H管理💘近民權西路站",
+      "url": "https://rent.591.com.tw/22376059",
+      "image": "https://img2.591.com.tw/house/2026/12/04/179637788974865808.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": "大同世界大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 48000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 51000,
+      "tags": [
+        "近捷運",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "王先生",
+      "updated_rel": "3天前更新",
+      "posted_at": "2026-12-05",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 51000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22368947": {
+      "listing_id": "22368947",
+      "title": "品嘉Whouse3房民權西路雙捷運車位另計費用",
+      "url": "https://rent.591.com.tw/22368947",
+      "image": "https://img1.591.com.tw/video/cover/2026-10-18/3285993.png!1000x.water2.png",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": "品嘉W house",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 35.1,
+      "floor": "3F",
+      "total_floor": "15F",
+      "price": 55000,
+      "extra_fee": 4365,
+      "fee_included": [],
+      "total_monthly": 59365,
+      "tags": [
+        "影片賞屋",
+        "近捷運",
+        "租金補貼",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "楊佳穎",
+      "updated_rel": "20天前更新",
+      "posted_at": "2026-11-18",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 59365
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22342985": {
+      "listing_id": "22342985",
+      "title": "◎正迪化街大稻埕商圈稀有電梯華廈交通生活機能完整方便",
+      "url": "https://rent.591.com.tw/22342985",
+      "image": "https://img2.591.com.tw/house/2026/11/05/179388000707247001.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "迪化街一段",
+      "community": "美華",
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 46.0,
+      "floor": "4F",
+      "total_floor": "8F",
+      "price": 58000,
+      "extra_fee": 2000,
+      "fee_included": [],
+      "total_monthly": 60000,
+      "tags": [
+        "近捷運",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "蔡先生",
+      "updated_rel": "15小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 60000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22332570": {
+      "listing_id": "22332570",
+      "title": "近台北車站/官方賴預約時間/詳情文宣說明",
+      "url": "https://rent.591.com.tw/22332570",
+      "image": "https://img1.591.com.tw/house/2026/11/11/179438883400855203.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "塔城街50巷12弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 25.0,
+      "floor": "4F",
+      "total_floor": "6F",
+      "price": 34000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 34000,
+      "tags": [
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "鄭先生",
+      "updated_rel": "21小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 34000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22330631": {
+      "listing_id": "22330631",
+      "title": "鉑斯💖民權西路站、大橋頭站、新屋首住、3房🚗另車💖",
+      "url": "https://rent.591.com.tw/22330631",
+      "image": "https://img1.591.com.tw/house/2026/10/19/179237393005210805.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 33.6,
+      "floor": "3F",
+      "total_floor": "15F",
+      "price": 55000,
+      "extra_fee": 4365,
+      "fee_included": [],
+      "total_monthly": 59365,
+      "tags": [
+        "近捷運",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入",
+        "可開伙",
+        "有車位"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "值班人員",
+      "updated_rel": "24小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 59365
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22325457": {
+      "listing_id": "22325457",
+      "title": "鉑斯💖民權西路✨大橋站🚇大空間",
+      "url": "https://rent.591.com.tw/22325457",
+      "image": "https://img1.591.com.tw/house/2026/11/10/179429699472632901.jpg!510x400.jpg",
+      "district": "大同區",
+      "street": "民權西路144巷5弄",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 36.7,
+      "floor": "11F",
+      "total_floor": "17F",
+      "price": 45000,
+      "extra_fee": 3000,
+      "fee_included": [],
+      "total_monthly": 48000,
+      "tags": [
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "可開伙",
+        "可養寵物"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "值班人員",
+      "updated_rel": "24小時內更新",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 48000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "22318979": {
+      "listing_id": "22318979",
+      "title": "延平北路近北車大稻埕電梯管理三房",
+      "url": "https://rent.591.com.tw/22318979",
+      "image": "https://img2.591.com.tw/video/cover/2024-07-28/1169310.png!1000x.water2.png",
+      "district": "大同區",
+      "street": "延平北路二段",
+      "community": "財群金融大樓",
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": null,
+      "size_ping": 45.4,
+      "floor": "7F",
+      "total_floor": "11F",
+      "price": 58000,
+      "extra_fee": 0,
+      "fee_included": [
+        "管理費"
+      ],
+      "total_monthly": 58000,
+      "tags": [
+        "影片賞屋",
+        "近捷運",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "poster_type": "仲介",
+      "poster_name": "吳先生",
+      "updated_rel": "2天前更新",
+      "posted_at": "2026-12-06",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "down_price": 0,
+      "subscription_id": "sub-001",
+      "region": "台北市",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 58000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C360953": {
+      "listing_id": "C360953",
+      "source": "sinyi",
+      "title": "迪化街電梯四房有前後陽台",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C360953",
+      "image": "https://res.sinyi.com.tw/rent/C360953/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "大同區",
+      "street": "迪化街一段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 1,
+      "size_ping": 46.05,
+      "floor": "4",
+      "total_floor": "8",
+      "price": 58000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 58000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/10/26 19:47",
+      "posted_at": "2026-10-26",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 58000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C367645": {
+      "listing_id": "C367645",
+      "source": "sinyi",
+      "title": "民權西雙捷運全新電梯三房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C367645",
+      "image": "https://res.sinyi.com.tw/rent/C367645/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "大同區",
+      "street": "民權西路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 3,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 33.57,
+      "floor": "3",
+      "total_floor": "15",
+      "price": 55000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 55000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/10/01 19:32",
+      "posted_at": "2026-10-01",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 55000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
     "22476776": {
       "listing_id": "22476776",
       "title": "元亨新富✨大四房大露台✨有意專業洽談",
@@ -2902,7 +6182,7 @@
         }
       ],
       "missing_count": 0,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "22394707": {
@@ -5528,110 +8808,6 @@
       "missing_count": 0,
       "watched": false
     },
-    "22419830": {
-      "listing_id": "22419830",
-      "title": "屋主整層4房32坪近台北車站近三個捷運站仲介勿擾服務管理0元",
-      "url": "https://rent.591.com.tw/22419830",
-      "image": "https://images.591.com.tw/index/house/newVersion/noImgBigNew.png",
-      "district": "大同區",
-      "street": "承德路二段",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 1,
-      "baths": null,
-      "size_ping": 30.0,
-      "floor": "2F",
-      "total_floor": "5F",
-      "price": 35000,
-      "extra_fee": 0,
-      "fee_included": [
-        "管理費",
-        "網路",
-        "第四臺"
-      ],
-      "total_monthly": 35000,
-      "tags": [
-        "屋主直租",
-        "近捷運",
-        "拎包入住",
-        "近商圈",
-        "有電梯",
-        "隨時可遷入"
-      ],
-      "poster_type": "屋主",
-      "poster_name": "屋主帶看屋",
-      "updated_rel": "13小時內更新",
-      "posted_at": "2026-12-08",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "status": "active",
-      "down_price": 0,
-      "subscription_id": "sub-003",
-      "region": "台北市",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-28",
-          "price": 34000
-        },
-        {
-          "date": "2026-12-04",
-          "price": 35000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "22393091": {
-      "listing_id": "22393091",
-      "title": "可夥/雅緻居所/宜居首選",
-      "url": "https://rent.591.com.tw/22393091",
-      "image": "https://img1.591.com.tw/house/2026/11/23/179540723484183200.jpg!510x400.jpg",
-      "district": "大同區",
-      "street": "民族西路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": null,
-      "size_ping": 33.1,
-      "floor": "2F",
-      "total_floor": "7F",
-      "price": 42000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 42000,
-      "tags": [
-        "拎包入住",
-        "有電梯",
-        "隨時可遷入",
-        "可開伙"
-      ],
-      "poster_type": "仲介",
-      "poster_name": "游潔霖",
-      "updated_rel": "15天前更新",
-      "posted_at": "2026-11-23",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-08",
-      "status": "active",
-      "down_price": 0,
-      "subscription_id": "sub-003",
-      "region": "台北市",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-23",
-          "price": 42000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "22231559": {
       "listing_id": "22231559",
       "title": "🔆全新油漆🔆超值大四房🔆公館站🔆三軍總醫院🔆可貓",
@@ -7019,7 +10195,7 @@
       "posted_at": "2026-12-07",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-07",
-      "status": "missing",
+      "status": "removed",
       "down_price": 0,
       "subscription_id": "sub-003",
       "region": "台北市",
@@ -7032,7 +10208,7 @@
           "price": 51230
         }
       ],
-      "missing_count": 1,
+      "missing_count": 2,
       "watched": false
     },
     "22368179": {
@@ -9523,7 +12699,7 @@
         }
       ],
       "missing_count": 135,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "22384270": {
@@ -14801,7 +17977,7 @@
           "price": 35000
         }
       ],
-      "missing_count": 254,
+      "missing_count": 255,
       "watched": false
     },
     "22380649": {
@@ -36386,7 +39562,7 @@
           "price": 35200
         }
       ],
-      "missing_count": 369,
+      "missing_count": 370,
       "watched": false
     },
     "22071403": {
@@ -47379,7 +50555,7 @@
         }
       ],
       "missing_count": 449,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "22134920": {
@@ -52735,7 +55911,7 @@
           "price": 31500
         }
       ],
-      "missing_count": 497,
+      "missing_count": 498,
       "watched": false
     },
     "22068413": {
@@ -53728,7 +56904,7 @@
         }
       ],
       "missing_count": 506,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21891654": {
@@ -59620,7 +62796,7 @@
         }
       ],
       "missing_count": 560,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21886191": {
@@ -60462,7 +63638,7 @@
         }
       ],
       "missing_count": 566,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21971431": {
@@ -60620,7 +63796,7 @@
         }
       ],
       "missing_count": 569,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21930267": {
@@ -60674,7 +63850,7 @@
         }
       ],
       "missing_count": 569,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21847127": {
@@ -61988,7 +65164,7 @@
         }
       ],
       "missing_count": 579,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21967147": {
@@ -62042,7 +65218,7 @@
         }
       ],
       "missing_count": 579,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21964456": {
@@ -63542,7 +66718,7 @@
         }
       ],
       "missing_count": 578,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21966010": {
@@ -63901,7 +67077,7 @@
         }
       ],
       "missing_count": 578,
-      "watched": true,
+      "watched": false,
       "note": ""
     },
     "21957371": {
@@ -99234,7 +102410,7 @@
           "price": 31000
         }
       ],
-      "missing_count": 640,
+      "missing_count": 641,
       "watched": false
     },
     "21795432": {
@@ -99338,7 +102514,7 @@
           "price": 12000
         }
       ],
-      "missing_count": 645,
+      "missing_count": 646,
       "watched": false
     },
     "21843204": {
@@ -105438,7 +108614,7 @@
           "price": 60119
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21831093": {
@@ -105486,7 +108662,7 @@
           "price": 86499
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21735303": {
@@ -105534,7 +108710,7 @@
           "price": 60120
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21814286": {
@@ -105582,7 +108758,7 @@
           "price": 40749
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21807449": {
@@ -105630,7 +108806,7 @@
           "price": 44000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21806140": {
@@ -105678,7 +108854,7 @@
           "price": 71008
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21805463": {
@@ -105726,7 +108902,7 @@
           "price": 59365
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21805178": {
@@ -105776,7 +108952,7 @@
           "price": 43000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21799609": {
@@ -105824,7 +109000,7 @@
           "price": 86496
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21795517": {
@@ -105875,7 +109051,7 @@
           "price": 37000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21790297": {
@@ -105922,7 +109098,7 @@
           "price": 86496
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21789881": {
@@ -105970,7 +109146,7 @@
           "price": 71200
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21726774": {
@@ -106018,7 +109194,7 @@
           "price": 78888
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21776659": {
@@ -106068,7 +109244,7 @@
           "price": 65000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21771837": {
@@ -106115,7 +109291,7 @@
           "price": 64365
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21771254": {
@@ -106167,7 +109343,7 @@
           "price": 58000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21758285": {
@@ -106216,7 +109392,7 @@
           "price": 45000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21752096": {
@@ -106264,7 +109440,7 @@
           "price": 36000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21750233": {
@@ -106312,7 +109488,7 @@
           "price": 70000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21749075": {
@@ -106360,7 +109536,7 @@
           "price": 74000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21741040": {
@@ -106409,7 +109585,7 @@
           "price": 45000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21733197": {
@@ -106456,7 +109632,7 @@
           "price": 80500
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21718684": {
@@ -106504,7 +109680,7 @@
           "price": 74949
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21717456": {
@@ -106554,7 +109730,7 @@
           "price": 75000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21563929": {
@@ -106602,7 +109778,7 @@
           "price": 39200
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21687016": {
@@ -106648,7 +109824,7 @@
           "price": 58000
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "21512473": {
@@ -106694,7 +109870,7 @@
           "price": 40750
         }
       ],
-      "missing_count": 775,
+      "missing_count": 776,
       "watched": false
     },
     "19338557": {
